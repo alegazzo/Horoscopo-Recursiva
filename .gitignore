@@ -297,6 +297,11 @@ node_modules/
 dist/
 .angular/
 
+# Claude Code meta files (not part of deliverable)
+CLAUDE.md
+docs/PLAN.md
+docs/DEFENSE.md
+
 # Visual Studio 6 build log
 *.plg
 
