@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Horoscopo.Api/Horoscopo.Api.csproj" />
+    <Project Path="src/Horoscopo.Application/Horoscopo.Application.csproj" />
+    <Project Path="src/Horoscopo.Domain/Horoscopo.Domain.csproj" />
+    <Project Path="src/Horoscopo.Infrastructure/Horoscopo.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Horoscopo.Api.Tests/Horoscopo.Api.Tests.csproj" />
+    <Project Path="tests/Horoscopo.Application.Tests/Horoscopo.Application.Tests.csproj" />
+    <Project Path="tests/Horoscopo.Domain.Tests/Horoscopo.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
